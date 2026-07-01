@@ -1,0 +1,231 @@
+{
+  "heading": "G6_listing possible outcomes of 2 events using 2 way tables",
+  "topics": [
+    {
+      "heading": "listing possible outcomes of 2 events using 2 way tables",
+      "questions": [
+
+{
+  "questionNo": 1,
+  "question": "Two spinners with colors: red, blue, and green are spun. Which of the following represents the correct structure of a two-way table for all possible outcomes?",
+  "options": [
+    { "image": "./assests/images/option/2.png" },
+    { "image": "./assests/images/option/3.png"  },
+    { "image": "./assests/images/option/4.png"  },
+    { "image": "./assests/images/option/5.png"  }
+  ],
+  "answer": 0,
+  "explanation": "To represent all combinations, list one event (colors) as rows and the other event (numbers) as columns, or colors as columns and numbers as rows."
+},
+{
+  "questionNo": 2,
+  "question": "A game consists of spinning a spinner and rolling a fair die.<br><img width = '25%' src = './assests/images/question/6a.png' ><br>Write the value of X, Y and Z in its 2 way table.",
+  "options": [
+    { "text": "X=B1, Y=B2, Z=B5" },
+    { "text": "X=P1, Y=B2, Z=O5" },
+    { "text": "X=B3, Y=G1, Z=O5" },
+    { "text": "X=O1, Y=B5, Z=G5" }
+  ],
+  "answer": 2,
+  "image":"./assests/images/question/6.png"
+},
+
+
+        {
+    "questionNo": 3,
+  "type": "area_model",
+  "image": "",
+  "question": "A fair <b>three-sided spinner</b> has sections labelled <b>3, 4, and 5</b>.<br>A fair <b>six-sided die</b> has faces numbered <b>1 to 6</b>.<br><br>The spinner is spun once, and the die is rolled once. The <b>two numbers are added</b> together to get a score.<br><br>Complete the table below to show <b>all the possible scores</b> from the spinner and die.<br><br><i>Two scores have been completed for you. Fill in the rest.</i>",
+  "area_model": {
+    "row_parts": ["3", "4", "5"],
+    "col_parts": ["1", "2", "3", "4", "5", "6"],
+    "cells": [
+      [null, "5", null, null, null, null],
+      [null, null, null, null, null, null],
+      [null, null, null, null, null, "11"]
+    ],
+    "cell_answers": [
+      [4, 5, 6, 7, 8, 9],
+      [5, 6, 7, 8, 9, 10],
+      [6, 7, 8, 9, 10, 11]
+    ],
+    "power_cells": []
+  }
+},
+
+{
+  "questionNo": 4,
+  "type": "area_model",
+  "image": "",
+  "question": "Raj has <b>two fair spinners</b>.<br><img width = '25%' src = './assests/images/question/9.png' ><br>He spins <b>both spinners once</b> and finds the <b>product</b> of the two numbers to get the score.<br><br>Complete the grid below to show <b>all possible scores</b> of the two spins.<br><br><i>Some values have already been filled in to help you get started.</i>",
+  "area_model": {
+    "row_parts": ["0", "1", "2"],
+    "col_parts": ["1", "2", "3", "4"],
+    "cells": [
+      [null, null, null, null],
+      ["1", null, null, null],
+      [null, null, null, "8"]
+    ],
+    "cell_answers": [
+      [0, 0, 0, 0],
+      [1, 2, 3, 4],
+      [2, 4, 6, 8]
+    ],
+    "power_cells": [],
+    "therefore": "",
+    "equation_rows": []
+  }
+},
+{
+  "questionNo": 5,
+  "type": "area_model",
+  "image": "",
+  "question": "The <b>Ace, King, Queen and Jack of Clubs</b> and the <b>Ace, King, Queen and Jack of Diamonds</b> are each placed into <b>separate piles</b>.<br><br>One card is picked from <b>each pile</b>.<br><br>The table below is a <b>sample space diagram</b> showing all the possible outcomes when one card is drawn from each pile.<br><br>Complete the grid by writing all the possible <b>pairs of cards</b> in the table.",
+  "area_model": {
+    "row_parts": ["A", "K", "Q", "J", ""],
+    "col_parts": ["A", "K", "Q", "J"],
+    "col_parts_position": "bottom",
+    "cells": [
+      [null, null, null, null],
+      [null, null, null, null],
+      [null, null, "QQ", null],
+      ["AJ", null, null, null]
+    ],
+    "cell_answers": [
+      ["AA", "KA", "QA", "JA"],
+      ["AK", "KK", "QK", "JK"],
+      ["AQ", "KQ", "QQ", "JQ"],
+      ["AJ", "KJ", "QJ", "JJ"]
+    ],
+    "power_cells": [],
+    "therefore": "",
+    "equation_rows": []
+  }
+}
+  ,
+  {
+  "questionNo": 6,
+  "question": "What is the total number of outcomes when a coin is tossed twice?",
+  "options": [
+    { "text": "10" },
+    { "text": "8" },
+    { "text": "6" },
+    { "text": "4" }
+  ],
+  "answer": 3,
+  "explanation": "Possible outcomes: HH, HT, TH, TT. Sample space = 4 outcomes."
+},
+{
+  "questionNo": 7,
+  "question": "A die is rolled and a spinner with 4 colors (Red, Blue, Green, Yellow) is spun. Which of the following is in the sample space?",
+  "options": [
+    { "text": "5-Pink" },
+    { "text": "7-Red" },
+    { "text": "Red-5" },
+    { "text": "Green-9" }
+  ],
+  "answer": 2,
+  "explanation": "Valid format = (Color, Number). Die gives numbers 1–6. Spinner gives color. Red-5 is the correct format."
+},
+{
+  "questionNo": 8,
+  "question": "Two different 3-color spinners (Red, Blue, Yellow) are spun. What is the size of the sample space?",
+  "options": [
+    { "text": "3" },
+    { "text": "6" },
+    { "text": "9" },
+    { "text": "12" }
+  ],
+  "answer": 2,
+  "explanation": "Each spinner has 3 outcomes. So, total outcomes = 3 × 3 = 9."
+},
+{
+  "questionNo": 9,
+  "question": "A coin is tossed and a 4-color spinner (R, G, B, Y) is spun. What is the sample space?",
+  "options": [
+    { "text": "{R, G, B, Y, H, T}" },
+    { "text": "{RH, RT, GH, GT, BH, BT, YH, YT}" },
+    { "text": "{R1, G1, B1, Y1}" },
+    { "text": "{H, T}" }
+  ],
+  "answer": 1,
+  "explanation": "There are 2 coin outcomes (H, T) and 4 spinner colors = 8 total combined outcomes."
+},
+{
+  "questionNo": 10,
+  "question": "A bag has marbles numbered 1 to 4. You draw one marble and spin a 3-color spinner. How many total outcomes are possible?",
+  "options": [
+    { "text": "4" },
+    { "text": "7" },
+    { "text": "12" },
+    { "text": "16" }
+  ],
+  "answer": 2,
+  "explanation": "4 numbered marbles × 3 spinner colors = 4 × 3 = 12 outcomes."
+},
+{
+  "questionNo": 11,
+  "question": "You select one letter from {A, B} and roll a standard die.<br><br>Is \"B-2\" a possible outcome?",
+  "options": [
+    { "text": "Yes" },
+    { "text": "No" }
+  ],
+  "answer": 0,
+  "explanation": "B is a valid letter, 2 is a valid number → correct outcome."
+},
+{
+  "questionNo": 12,
+  "question": "You pick a dessert from {Cake, Ice cream, Pie} and a drink from {Juice, Milk}.<br><br>Is \"Cake-Water\" a possible outcome?",
+  "options": [
+    { "text": "Yes" },
+    { "text": "No" }
+  ],
+  "answer": 1,
+  "explanation": "There is no Water option in the drink list."
+},
+{
+  "questionNo": 13,
+  "question": "You spin a spinner with colors {Red, Blue, Green} and toss a coin (Head, Tail).<br><br>Is \"Green-Tail\" a possible outcome?",
+  "options": [
+    { "text": "Yes" },
+    { "text": "No" }
+  ],
+  "answer": 0,
+  "explanation": "Both parts are valid. Spinner = Green, Coin = Tail."
+},
+{
+  "questionNo": 14,
+  "question": "You roll a standard 6-sided die and spin a spinner with colours {Red, Blue, Green}.<br><br>Is \"Blue-4\" a possible outcome?",
+  "options": [
+    { "text": "Yes" },
+    { "text": "No" }
+  ],
+  "answer": 0,
+  "explanation": "The spinner can land on Blue, and the die can show 4. Both are valid outcomes, so Blue-4 is a possible outcome."
+},
+{
+  "questionNo": 15,
+  "question": "You toss a fair coin and choose one letter from {X, Y, Z}.<br><br>Is \"Heads-Y\" a possible outcome?",
+  "options": [
+    { "text": "Yes" },
+    { "text": "No" }
+  ],
+  "answer": 0,
+  "explanation": "The coin can land on Heads, and Y is one of the available letters. Therefore, Heads-Y is a possible outcome."
+},
+{
+  "questionNo": 16,
+  "question": "You spin a spinner with numbers {2, 4, 6, 8} and toss a fair coin.<br><br>Is \"Tail-5\" a possible outcome?",
+  "options": [
+    { "text": "Yes" },
+    { "text": "No" }
+  ],
+  "answer": 1,
+  "explanation": "Although Tail is a possible coin outcome, 5 is not on the spinner. Therefore, Tail-5 is not a possible outcome."
+}
+
+]
+
+    }
+  ]
+}
